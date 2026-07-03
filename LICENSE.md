@@ -1,4 +1,4 @@
-
+Enhance your Surfshark experience with Surfshark ultra-secure Extension: 24/7-support & split-tunneling, the #1 extension. Includes 24/7-support and split-tunneling for a safer
 
 
 
